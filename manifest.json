@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "NoDB - ChatGPT experiment",
+  "version": "0.1.0",
+  "description": "Disable window.indexedDB only on ChatGPT for a reversible disk-write experiment.",
+  "content_scripts": [{
+    "matches": ["https://chatgpt.com/*"],
+    "js": ["block.js"],
+    "run_at": "document_start",
+    "world": "MAIN"
+  }]
+}
